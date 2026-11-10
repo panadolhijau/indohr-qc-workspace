@@ -1,0 +1,3500 @@
+{
+ "mapVersion": 1,
+ "generatedBy": "scripts/build-template-map.mjs",
+ "template": {
+  "description": "Nokia Surge ATP template \"PER 15 OKTOBER 2026\" (structure verified against the supplied file).",
+  "outOfScope": {
+   "boundaryText": "SITE ACCEPTANCE DOCUMENT CHECKLIST",
+   "expectedBoundaryBodyIndex": 96,
+   "keepSectPrFromBodyIndex": 133,
+   "toc": {
+    "table": 3,
+    "removeRowsStartingWith": [
+     "4.",
+     "5.",
+     "6."
+    ]
+   }
+  },
+  "exampleDataMarkers": [
+   "31JKB_0197",
+   "TBG_GEREJASALVATOR",
+   "31JKT_0237",
+   "FWA 5G SA",
+   "014029690"
+  ]
+ },
+ "slots": [
+  {
+   "required": true,
+   "sector": null,
+   "sub": null,
+   "mode": "stack",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "delivery",
+    "surat jalan",
+    " dn "
+   ],
+   "id": "dn_1",
+   "label": "Delivery Note image 1",
+   "section": "Delivery Note",
+   "group": "Delivery Note",
+   "ordinal": 1,
+   "visual": [
+    {
+     "category": "delivery_note_document",
+     "weight": 1
+    },
+    {
+     "category": "spreadsheet_screenshot",
+     "weight": 0.85
+    },
+    {
+     "category": "map_or_screenshot",
+     "weight": 0.3
+    }
+   ],
+   "location": {
+    "table": 4,
+    "row": 7,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 4,
+     "row": 6,
+     "cell": 0,
+     "text": "2. Delivery Note (DN)"
+    }
+   ],
+   "note": "The template example stacks 5 screenshot slices in one cell. How many DN images are required is NOT confirmed; unused positions are simply omitted."
+  },
+  {
+   "required": false,
+   "sector": null,
+   "sub": null,
+   "mode": "stack",
+   "imageIndex": 1,
+   "labelConfidence": "template",
+   "hints": [
+    "delivery",
+    "surat jalan",
+    " dn "
+   ],
+   "id": "dn_2",
+   "label": "Delivery Note image 2",
+   "section": "Delivery Note",
+   "group": "Delivery Note",
+   "ordinal": 2,
+   "visual": [
+    {
+     "category": "delivery_note_document",
+     "weight": 1
+    },
+    {
+     "category": "spreadsheet_screenshot",
+     "weight": 0.85
+    },
+    {
+     "category": "map_or_screenshot",
+     "weight": 0.3
+    }
+   ],
+   "location": {
+    "table": 4,
+    "row": 7,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 4,
+     "row": 6,
+     "cell": 0,
+     "text": "2. Delivery Note (DN)"
+    }
+   ],
+   "note": "Optional position. Omitted from the document if left empty."
+  },
+  {
+   "required": false,
+   "sector": null,
+   "sub": null,
+   "mode": "stack",
+   "imageIndex": 2,
+   "labelConfidence": "template",
+   "hints": [
+    "delivery",
+    "surat jalan",
+    " dn "
+   ],
+   "id": "dn_3",
+   "label": "Delivery Note image 3",
+   "section": "Delivery Note",
+   "group": "Delivery Note",
+   "ordinal": 3,
+   "visual": [
+    {
+     "category": "delivery_note_document",
+     "weight": 1
+    },
+    {
+     "category": "spreadsheet_screenshot",
+     "weight": 0.85
+    },
+    {
+     "category": "map_or_screenshot",
+     "weight": 0.3
+    }
+   ],
+   "location": {
+    "table": 4,
+    "row": 7,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 4,
+     "row": 6,
+     "cell": 0,
+     "text": "2. Delivery Note (DN)"
+    }
+   ],
+   "note": "Optional position. Omitted from the document if left empty."
+  },
+  {
+   "required": false,
+   "sector": null,
+   "sub": null,
+   "mode": "stack",
+   "imageIndex": 3,
+   "labelConfidence": "template",
+   "hints": [
+    "delivery",
+    "surat jalan",
+    " dn "
+   ],
+   "id": "dn_4",
+   "label": "Delivery Note image 4",
+   "section": "Delivery Note",
+   "group": "Delivery Note",
+   "ordinal": 4,
+   "visual": [
+    {
+     "category": "delivery_note_document",
+     "weight": 1
+    },
+    {
+     "category": "spreadsheet_screenshot",
+     "weight": 0.85
+    },
+    {
+     "category": "map_or_screenshot",
+     "weight": 0.3
+    }
+   ],
+   "location": {
+    "table": 4,
+    "row": 7,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 4,
+     "row": 6,
+     "cell": 0,
+     "text": "2. Delivery Note (DN)"
+    }
+   ],
+   "note": "Optional position. Omitted from the document if left empty."
+  },
+  {
+   "required": false,
+   "sector": null,
+   "sub": null,
+   "mode": "stack",
+   "imageIndex": 4,
+   "labelConfidence": "template",
+   "hints": [
+    "delivery",
+    "surat jalan",
+    " dn "
+   ],
+   "id": "dn_5",
+   "label": "Delivery Note image 5",
+   "section": "Delivery Note",
+   "group": "Delivery Note",
+   "ordinal": 5,
+   "visual": [
+    {
+     "category": "delivery_note_document",
+     "weight": 1
+    },
+    {
+     "category": "spreadsheet_screenshot",
+     "weight": 0.85
+    },
+    {
+     "category": "map_or_screenshot",
+     "weight": 0.3
+    }
+   ],
+   "location": {
+    "table": 4,
+    "row": 7,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 4,
+     "row": 6,
+     "cell": 0,
+     "text": "2. Delivery Note (DN)"
+    }
+   ],
+   "note": "Optional position. Omitted from the document if left empty."
+  },
+  {
+   "required": false,
+   "sector": null,
+   "sub": null,
+   "mode": "stack",
+   "imageIndex": 5,
+   "labelConfidence": "template",
+   "hints": [
+    "delivery",
+    "surat jalan",
+    " dn "
+   ],
+   "id": "dn_6",
+   "label": "Delivery Note image 6",
+   "section": "Delivery Note",
+   "group": "Delivery Note",
+   "ordinal": 6,
+   "visual": [
+    {
+     "category": "delivery_note_document",
+     "weight": 1
+    },
+    {
+     "category": "spreadsheet_screenshot",
+     "weight": 0.85
+    },
+    {
+     "category": "map_or_screenshot",
+     "weight": 0.3
+    }
+   ],
+   "location": {
+    "table": 4,
+    "row": 7,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 4,
+     "row": 6,
+     "cell": 0,
+     "text": "2. Delivery Note (DN)"
+    }
+   ],
+   "note": "Optional position. Omitted from the document if left empty."
+  },
+  {
+   "required": false,
+   "sector": null,
+   "sub": null,
+   "mode": "stack",
+   "imageIndex": 6,
+   "labelConfidence": "template",
+   "hints": [
+    "delivery",
+    "surat jalan",
+    " dn "
+   ],
+   "id": "dn_7",
+   "label": "Delivery Note image 7",
+   "section": "Delivery Note",
+   "group": "Delivery Note",
+   "ordinal": 7,
+   "visual": [
+    {
+     "category": "delivery_note_document",
+     "weight": 1
+    },
+    {
+     "category": "spreadsheet_screenshot",
+     "weight": 0.85
+    },
+    {
+     "category": "map_or_screenshot",
+     "weight": 0.3
+    }
+   ],
+   "location": {
+    "table": 4,
+    "row": 7,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 4,
+     "row": 6,
+     "cell": 0,
+     "text": "2. Delivery Note (DN)"
+    }
+   ],
+   "note": "Optional position. Omitted from the document if left empty."
+  },
+  {
+   "required": false,
+   "sector": null,
+   "sub": null,
+   "mode": "stack",
+   "imageIndex": 7,
+   "labelConfidence": "template",
+   "hints": [
+    "delivery",
+    "surat jalan",
+    " dn "
+   ],
+   "id": "dn_8",
+   "label": "Delivery Note image 8",
+   "section": "Delivery Note",
+   "group": "Delivery Note",
+   "ordinal": 8,
+   "visual": [
+    {
+     "category": "delivery_note_document",
+     "weight": 1
+    },
+    {
+     "category": "spreadsheet_screenshot",
+     "weight": 0.85
+    },
+    {
+     "category": "map_or_screenshot",
+     "weight": 0.3
+    }
+   ],
+   "location": {
+    "table": 4,
+    "row": 7,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 4,
+     "row": 6,
+     "cell": 0,
+     "text": "2. Delivery Note (DN)"
+    }
+   ],
+   "note": "Optional position. Omitted from the document if left empty."
+  },
+  {
+   "required": false,
+   "sector": null,
+   "sub": null,
+   "mode": "stack",
+   "imageIndex": 0,
+   "labelConfidence": "inferred",
+   "hints": [
+    "google earth",
+    "earth",
+    "map"
+   ],
+   "id": "google_earth",
+   "label": "Google Earth screenshot (under Antenna Parameter table)",
+   "section": "Site Location (Google Earth)",
+   "group": "Google Earth",
+   "ordinal": 1,
+   "visual": [
+    {
+     "category": "map_or_screenshot",
+     "weight": 1
+    },
+    {
+     "category": "spreadsheet_screenshot",
+     "weight": 0.2
+    }
+   ],
+   "location": {
+    "table": 4,
+    "row": 5,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 4,
+     "row": 1,
+     "cell": 0,
+     "text": "Antenna Parameter"
+    }
+   ],
+   "note": "The template has an EMPTY, unlabeled area under the heading \"1. Site Location (Google Earth)\". It is presumed to be for a Google Earth screenshot but this is not stated in the template. Confirm with your supervisor before relying on it."
+  },
+  {
+   "required": true,
+   "sector": null,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "tower"
+   ],
+   "id": "site_photo_tower",
+   "label": "Photo Tower",
+   "section": "Installation Photo: Site Location",
+   "group": "Site Location",
+   "ordinal": 1,
+   "visual": [
+    {
+     "category": "tower_overview",
+     "weight": 1
+    },
+    {
+     "category": "site_surroundings",
+     "weight": 0.3
+    }
+   ],
+   "location": {
+    "table": 5,
+    "row": 7,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 5,
+     "row": 6,
+     "cell": 0,
+     "text": "Photo Tower"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": null,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "view site",
+    "site view"
+   ],
+   "id": "site_view_site",
+   "label": "View Site",
+   "section": "Installation Photo: Site Location",
+   "group": "Site Location",
+   "ordinal": 2,
+   "visual": [
+    {
+     "category": "site_surroundings",
+     "weight": 1
+    },
+    {
+     "category": "tower_overview",
+     "weight": 0.5
+    }
+   ],
+   "location": {
+    "table": 5,
+    "row": 7,
+    "cell": 1
+   },
+   "expect": [
+    {
+     "table": 5,
+     "row": 6,
+     "cell": 1,
+     "text": "View Site"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": null,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "inferred",
+   "hints": [
+    "bbu"
+   ],
+   "id": "bbu_overview",
+   "label": "BBU Installation (photo directly under the section title)",
+   "section": "Installation Photo: BBU Installation",
+   "group": "BBU Installation",
+   "ordinal": 1,
+   "visual": [
+    {
+     "category": "bbu_unit",
+     "weight": 1
+    },
+    {
+     "category": "equipment_pole_overview",
+     "weight": 0.5
+    }
+   ],
+   "location": {
+    "table": 6,
+    "row": 1,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 6,
+     "row": 0,
+     "cell": 0,
+     "text": "BBU Installation"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": null,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "bbu"
+   ],
+   "id": "bbu_cabinet",
+   "label": "BBU Cabinet",
+   "section": "Installation Photo: BBU Installation",
+   "group": "BBU Installation",
+   "ordinal": 2,
+   "visual": [
+    {
+     "category": "bbu_unit",
+     "weight": 1
+    }
+   ],
+   "location": {
+    "table": 6,
+    "row": 3,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 6,
+     "row": 2,
+     "cell": 0,
+     "text": "BBU Cabinet"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": null,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "mcb"
+   ],
+   "id": "mcb_installation",
+   "label": "MCB Installation",
+   "section": "Installation Photo: BBU Installation",
+   "group": "BBU Installation",
+   "ordinal": 3,
+   "visual": [
+    {
+     "category": "mcb_breaker_panel",
+     "weight": 1
+    }
+   ],
+   "location": {
+    "table": 6,
+    "row": 3,
+    "cell": 2
+   },
+   "expect": [
+    {
+     "table": 6,
+     "row": 2,
+     "cell": 2,
+     "text": "MCB Installation"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": null,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "cpri"
+   ],
+   "id": "cpri_labelling_1",
+   "label": "CPRI Labelling (photo 1)",
+   "section": "Installation Photo: BBU Installation",
+   "group": "BBU Installation",
+   "ordinal": 4,
+   "visual": [
+    {
+     "category": "cpri_cables",
+     "weight": 1
+    },
+    {
+     "category": "bbu_unit",
+     "weight": 0.4
+    }
+   ],
+   "location": {
+    "table": 6,
+    "row": 5,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 6,
+     "row": 4,
+     "cell": 0,
+     "text": "CPRI Labelling"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": null,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "inferred",
+   "hints": [
+    "cpri"
+   ],
+   "id": "cpri_labelling_2",
+   "label": "CPRI Labelling (photo 2, unlabeled second cell)",
+   "section": "Installation Photo: BBU Installation",
+   "group": "BBU Installation",
+   "ordinal": 5,
+   "visual": [
+    {
+     "category": "cpri_cables",
+     "weight": 1
+    },
+    {
+     "category": "bbu_unit",
+     "weight": 0.4
+    }
+   ],
+   "location": {
+    "table": 6,
+    "row": 5,
+    "cell": 2
+   },
+   "expect": [
+    {
+     "table": 6,
+     "row": 4,
+     "cell": 0,
+     "text": "CPRI Labelling"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": null,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "inferred",
+   "hints": [
+    "apra",
+    "power"
+   ],
+   "id": "apra_overview",
+   "label": "Outdoor APRA power supply (photo directly under the sub-title)",
+   "section": "Installation Photo: BBU Installation",
+   "group": "BBU Installation",
+   "ordinal": 6,
+   "visual": [
+    {
+     "category": "power_supply_unit",
+     "weight": 1
+    }
+   ],
+   "location": {
+    "table": 6,
+    "row": 7,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 6,
+     "row": 6,
+     "cell": 0,
+     "text": "Outdoor APRA power supply"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": null,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "apra",
+    "power"
+   ],
+   "id": "apra_installation",
+   "label": "Outdoor APRA power supply Installation",
+   "section": "Installation Photo: BBU Installation",
+   "group": "BBU Installation",
+   "ordinal": 7,
+   "visual": [
+    {
+     "category": "power_supply_unit",
+     "weight": 1
+    }
+   ],
+   "location": {
+    "table": 6,
+    "row": 9,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 6,
+     "row": 8,
+     "cell": 0,
+     "text": "Outdoor APRA power supply Installation"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": null,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "pole",
+    "overview"
+   ],
+   "id": "equipment_pole_overview",
+   "label": "Overview Equipment & Pole installation",
+   "section": "Installation Photo: BBU Installation",
+   "group": "BBU Installation",
+   "ordinal": 8,
+   "visual": [
+    {
+     "category": "equipment_pole_overview",
+     "weight": 1
+    },
+    {
+     "category": "antenna_overview",
+     "weight": 0.4
+    },
+    {
+     "category": "rru_unit",
+     "weight": 0.3
+    }
+   ],
+   "location": {
+    "table": 6,
+    "row": 9,
+    "cell": 2
+   },
+   "expect": [
+    {
+     "table": 6,
+     "row": 8,
+     "cell": 2,
+     "text": "Overview Equipment & Pole installation"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": null,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "router",
+    "closed"
+   ],
+   "id": "router_cabinet_closed",
+   "label": "Router Cabinet Installation Closed",
+   "section": "Installation Photo: BBU Installation",
+   "group": "BBU Installation",
+   "ordinal": 9,
+   "visual": [
+    {
+     "category": "router_cabinet_closed",
+     "weight": 1
+    },
+    {
+     "category": "router_cabinet_open",
+     "weight": 0.15
+    }
+   ],
+   "location": {
+    "table": 6,
+    "row": 11,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 6,
+     "row": 10,
+     "cell": 0,
+     "text": "Router Cabinet Installation Closed"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": null,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "router",
+    "open"
+   ],
+   "id": "router_cabinet_opened",
+   "label": "Router Cabinet Installation Opened",
+   "section": "Installation Photo: BBU Installation",
+   "group": "BBU Installation",
+   "ordinal": 10,
+   "visual": [
+    {
+     "category": "router_cabinet_open",
+     "weight": 1
+    }
+   ],
+   "location": {
+    "table": 6,
+    "row": 11,
+    "cell": 2
+   },
+   "expect": [
+    {
+     "table": 6,
+     "row": 10,
+     "cell": 2,
+     "text": "Router Cabinet Installation Opened"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 1,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "antenna"
+   ],
+   "id": "antenna_s1_photo",
+   "label": "Antenna photo, Sector 1",
+   "section": "Installation Photo: Antenna Installation",
+   "group": "Antenna Installation, Sector 1",
+   "ordinal": 1,
+   "visual": [
+    {
+     "category": "antenna_overview",
+     "weight": 1
+    },
+    {
+     "category": "rru_unit",
+     "weight": 0.2
+    }
+   ],
+   "location": {
+    "table": 8,
+    "row": 1,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 8,
+     "row": 0,
+     "cell": 0,
+     "text": "Sector 1"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 1,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "sn",
+    "serial"
+   ],
+   "id": "antenna_s1_sn",
+   "label": "SN New Antenna Equipment Sector 1",
+   "section": "Installation Photo: Antenna Installation",
+   "group": "Antenna Installation, Sector 1",
+   "ordinal": 2,
+   "visual": [
+    {
+     "category": "antenna_serial_label",
+     "weight": 1
+    },
+    {
+     "category": "rru_serial_label",
+     "weight": 0.3
+    }
+   ],
+   "location": {
+    "table": 8,
+    "row": 1,
+    "cell": 1
+   },
+   "expect": [
+    {
+     "table": 8,
+     "row": 0,
+     "cell": 1,
+     "text": "SN New Antenna Equipment Sector 1"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 2,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "antenna"
+   ],
+   "id": "antenna_s2_photo",
+   "label": "Antenna photo, Sector 2",
+   "section": "Installation Photo: Antenna Installation",
+   "group": "Antenna Installation, Sector 2",
+   "ordinal": 1,
+   "visual": [
+    {
+     "category": "antenna_overview",
+     "weight": 1
+    },
+    {
+     "category": "rru_unit",
+     "weight": 0.2
+    }
+   ],
+   "location": {
+    "table": 8,
+    "row": 4,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 8,
+     "row": 3,
+     "cell": 0,
+     "text": "Sector 2"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 2,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "sn",
+    "serial"
+   ],
+   "id": "antenna_s2_sn",
+   "label": "SN New Antenna Equipment Sector 2",
+   "section": "Installation Photo: Antenna Installation",
+   "group": "Antenna Installation, Sector 2",
+   "ordinal": 2,
+   "visual": [
+    {
+     "category": "antenna_serial_label",
+     "weight": 1
+    },
+    {
+     "category": "rru_serial_label",
+     "weight": 0.3
+    }
+   ],
+   "location": {
+    "table": 8,
+    "row": 4,
+    "cell": 1
+   },
+   "expect": [
+    {
+     "table": 8,
+     "row": 3,
+     "cell": 1,
+     "text": "SN New Antenna Equipment Sector 2"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 3,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "antenna"
+   ],
+   "id": "antenna_s3_photo",
+   "label": "Antenna photo, Sector 3",
+   "section": "Installation Photo: Antenna Installation",
+   "group": "Antenna Installation, Sector 3",
+   "ordinal": 1,
+   "visual": [
+    {
+     "category": "antenna_overview",
+     "weight": 1
+    },
+    {
+     "category": "rru_unit",
+     "weight": 0.2
+    }
+   ],
+   "location": {
+    "table": 8,
+    "row": 7,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 8,
+     "row": 6,
+     "cell": 0,
+     "text": "Sector 3"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 3,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "sn",
+    "serial"
+   ],
+   "id": "antenna_s3_sn",
+   "label": "SN New Antenna Equipment Sector 3",
+   "section": "Installation Photo: Antenna Installation",
+   "group": "Antenna Installation, Sector 3",
+   "ordinal": 2,
+   "visual": [
+    {
+     "category": "antenna_serial_label",
+     "weight": 1
+    },
+    {
+     "category": "rru_serial_label",
+     "weight": 0.3
+    }
+   ],
+   "location": {
+    "table": 8,
+    "row": 7,
+    "cell": 1
+   },
+   "expect": [
+    {
+     "table": 8,
+     "row": 6,
+     "cell": 1,
+     "text": "SN New Antenna Equipment Sector 3"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 1,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "height"
+   ],
+   "id": "antenna_height_s1_1",
+   "label": "Antenna Height Sector 1, photo 1 of 2",
+   "section": "Installation Photo: Antenna Height",
+   "group": "Antenna Height, Sector 1",
+   "ordinal": 1,
+   "visual": [
+    {
+     "category": "antenna_height_measurement",
+     "weight": 1
+    },
+    {
+     "category": "antenna_overview",
+     "weight": 0.4
+    }
+   ],
+   "location": {
+    "table": 10,
+    "row": 1,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 10,
+     "row": 0,
+     "cell": 0,
+     "text": "Sector 1"
+    }
+   ],
+   "note": "Both photos sit side by side in one cell in the template."
+  },
+  {
+   "required": true,
+   "sector": 1,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 1,
+   "labelConfidence": "template",
+   "hints": [
+    "height"
+   ],
+   "id": "antenna_height_s1_2",
+   "label": "Antenna Height Sector 1, photo 2 of 2",
+   "section": "Installation Photo: Antenna Height",
+   "group": "Antenna Height, Sector 1",
+   "ordinal": 2,
+   "visual": [
+    {
+     "category": "antenna_height_measurement",
+     "weight": 1
+    },
+    {
+     "category": "antenna_overview",
+     "weight": 0.4
+    }
+   ],
+   "location": {
+    "table": 10,
+    "row": 1,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 10,
+     "row": 0,
+     "cell": 0,
+     "text": "Sector 1"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 2,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "height"
+   ],
+   "id": "antenna_height_s2_1",
+   "label": "Antenna Height Sector 2, photo 1 of 2",
+   "section": "Installation Photo: Antenna Height",
+   "group": "Antenna Height, Sector 2",
+   "ordinal": 1,
+   "visual": [
+    {
+     "category": "antenna_height_measurement",
+     "weight": 1
+    },
+    {
+     "category": "antenna_overview",
+     "weight": 0.4
+    }
+   ],
+   "location": {
+    "table": 10,
+    "row": 3,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 10,
+     "row": 2,
+     "cell": 0,
+     "text": "Sector 2"
+    }
+   ],
+   "note": "Both photos sit side by side in one cell in the template."
+  },
+  {
+   "required": true,
+   "sector": 2,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 1,
+   "labelConfidence": "template",
+   "hints": [
+    "height"
+   ],
+   "id": "antenna_height_s2_2",
+   "label": "Antenna Height Sector 2, photo 2 of 2",
+   "section": "Installation Photo: Antenna Height",
+   "group": "Antenna Height, Sector 2",
+   "ordinal": 2,
+   "visual": [
+    {
+     "category": "antenna_height_measurement",
+     "weight": 1
+    },
+    {
+     "category": "antenna_overview",
+     "weight": 0.4
+    }
+   ],
+   "location": {
+    "table": 10,
+    "row": 3,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 10,
+     "row": 2,
+     "cell": 0,
+     "text": "Sector 2"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 3,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "height"
+   ],
+   "id": "antenna_height_s3_1",
+   "label": "Antenna Height Sector 3, photo 1 of 2",
+   "section": "Installation Photo: Antenna Height",
+   "group": "Antenna Height, Sector 3",
+   "ordinal": 1,
+   "visual": [
+    {
+     "category": "antenna_height_measurement",
+     "weight": 1
+    },
+    {
+     "category": "antenna_overview",
+     "weight": 0.4
+    }
+   ],
+   "location": {
+    "table": 10,
+    "row": 5,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 10,
+     "row": 4,
+     "cell": 0,
+     "text": "Sector 3"
+    }
+   ],
+   "note": "Both photos sit side by side in one cell in the template."
+  },
+  {
+   "required": true,
+   "sector": 3,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 1,
+   "labelConfidence": "template",
+   "hints": [
+    "height"
+   ],
+   "id": "antenna_height_s3_2",
+   "label": "Antenna Height Sector 3, photo 2 of 2",
+   "section": "Installation Photo: Antenna Height",
+   "group": "Antenna Height, Sector 3",
+   "ordinal": 2,
+   "visual": [
+    {
+     "category": "antenna_height_measurement",
+     "weight": 1
+    },
+    {
+     "category": "antenna_overview",
+     "weight": 0.4
+    }
+   ],
+   "location": {
+    "table": 10,
+    "row": 5,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 10,
+     "row": 4,
+     "cell": 0,
+     "text": "Sector 3"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 1,
+   "sub": "a",
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "rru"
+   ],
+   "id": "rru_s1a_photo",
+   "label": "RRU photo, Sector 1 A",
+   "section": "Installation Photo: RRU Installation",
+   "group": "RRU Installation, Sector 1 A",
+   "ordinal": 1,
+   "visual": [
+    {
+     "category": "rru_unit",
+     "weight": 1
+    },
+    {
+     "category": "antenna_overview",
+     "weight": 0.3
+    }
+   ],
+   "location": {
+    "table": 12,
+    "row": 1,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 12,
+     "row": 0,
+     "cell": 0,
+     "text": "Sector 1 A"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 1,
+   "sub": "a",
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "module",
+    "sn",
+    "serial"
+   ],
+   "id": "rru_s1a_sn",
+   "label": "SN New Module Equipment Sector 1 A",
+   "section": "Installation Photo: RRU Installation",
+   "group": "RRU Installation, Sector 1 A",
+   "ordinal": 2,
+   "visual": [
+    {
+     "category": "rru_serial_label",
+     "weight": 1
+    },
+    {
+     "category": "antenna_serial_label",
+     "weight": 0.3
+    }
+   ],
+   "location": {
+    "table": 12,
+    "row": 1,
+    "cell": 1
+   },
+   "expect": [
+    {
+     "table": 12,
+     "row": 0,
+     "cell": 1,
+     "text": "SN New Module Equipment Sector 1 A"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 1,
+   "sub": "a",
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "bracket"
+   ],
+   "id": "rru_s1a_bracket",
+   "label": "RRU Bracket Installation Sector 1 A",
+   "section": "Installation Photo: RRU Installation",
+   "group": "RRU Installation, Sector 1 A",
+   "ordinal": 3,
+   "visual": [
+    {
+     "category": "rru_bracket",
+     "weight": 1
+    },
+    {
+     "category": "rru_unit",
+     "weight": 0.4
+    }
+   ],
+   "location": {
+    "table": 12,
+    "row": 3,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 12,
+     "row": 2,
+     "cell": 0,
+     "text": "RRU Bracket Installation Sector 1 A"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 1,
+   "sub": "b",
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "rru"
+   ],
+   "id": "rru_s1b_photo",
+   "label": "RRU photo, Sector 1 B",
+   "section": "Installation Photo: RRU Installation",
+   "group": "RRU Installation, Sector 1 B",
+   "ordinal": 1,
+   "visual": [
+    {
+     "category": "rru_unit",
+     "weight": 1
+    },
+    {
+     "category": "antenna_overview",
+     "weight": 0.3
+    }
+   ],
+   "location": {
+    "table": 13,
+    "row": 1,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 13,
+     "row": 0,
+     "cell": 0,
+     "text": "Sector 1 B"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 1,
+   "sub": "b",
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "module",
+    "sn",
+    "serial"
+   ],
+   "id": "rru_s1b_sn",
+   "label": "SN New Module Equipment Sector 1 B",
+   "section": "Installation Photo: RRU Installation",
+   "group": "RRU Installation, Sector 1 B",
+   "ordinal": 2,
+   "visual": [
+    {
+     "category": "rru_serial_label",
+     "weight": 1
+    },
+    {
+     "category": "antenna_serial_label",
+     "weight": 0.3
+    }
+   ],
+   "location": {
+    "table": 13,
+    "row": 1,
+    "cell": 1
+   },
+   "expect": [
+    {
+     "table": 13,
+     "row": 0,
+     "cell": 1,
+     "text": "SN New Module Equipment Sector 1 B"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 1,
+   "sub": "b",
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "bracket"
+   ],
+   "id": "rru_s1b_bracket",
+   "label": "RRU Bracket Installation Sector 1 B",
+   "section": "Installation Photo: RRU Installation",
+   "group": "RRU Installation, Sector 1 B",
+   "ordinal": 3,
+   "visual": [
+    {
+     "category": "rru_bracket",
+     "weight": 1
+    },
+    {
+     "category": "rru_unit",
+     "weight": 0.4
+    }
+   ],
+   "location": {
+    "table": 13,
+    "row": 3,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 13,
+     "row": 2,
+     "cell": 0,
+     "text": "RRU Bracket Installation Sector 1 B"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 2,
+   "sub": "a",
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "rru"
+   ],
+   "id": "rru_s2a_photo",
+   "label": "RRU photo, Sector 2 A",
+   "section": "Installation Photo: RRU Installation",
+   "group": "RRU Installation, Sector 2 A",
+   "ordinal": 1,
+   "visual": [
+    {
+     "category": "rru_unit",
+     "weight": 1
+    },
+    {
+     "category": "antenna_overview",
+     "weight": 0.3
+    }
+   ],
+   "location": {
+    "table": 15,
+    "row": 1,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 15,
+     "row": 0,
+     "cell": 0,
+     "text": "Sector 2 A"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 2,
+   "sub": "a",
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "module",
+    "sn",
+    "serial"
+   ],
+   "id": "rru_s2a_sn",
+   "label": "SN New Module Equipment Sector 2 A",
+   "section": "Installation Photo: RRU Installation",
+   "group": "RRU Installation, Sector 2 A",
+   "ordinal": 2,
+   "visual": [
+    {
+     "category": "rru_serial_label",
+     "weight": 1
+    },
+    {
+     "category": "antenna_serial_label",
+     "weight": 0.3
+    }
+   ],
+   "location": {
+    "table": 15,
+    "row": 1,
+    "cell": 1
+   },
+   "expect": [
+    {
+     "table": 15,
+     "row": 0,
+     "cell": 1,
+     "text": "SN New Module Equipment Sector 2 A"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 2,
+   "sub": "a",
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "bracket"
+   ],
+   "id": "rru_s2a_bracket",
+   "label": "RRU Bracket Installation Sector 2 A",
+   "section": "Installation Photo: RRU Installation",
+   "group": "RRU Installation, Sector 2 A",
+   "ordinal": 3,
+   "visual": [
+    {
+     "category": "rru_bracket",
+     "weight": 1
+    },
+    {
+     "category": "rru_unit",
+     "weight": 0.4
+    }
+   ],
+   "location": {
+    "table": 15,
+    "row": 3,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 15,
+     "row": 2,
+     "cell": 0,
+     "text": "RRU Bracket Installation Sector 2 A"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 2,
+   "sub": "b",
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "rru"
+   ],
+   "id": "rru_s2b_photo",
+   "label": "RRU photo, Sector 2 B",
+   "section": "Installation Photo: RRU Installation",
+   "group": "RRU Installation, Sector 2 B",
+   "ordinal": 1,
+   "visual": [
+    {
+     "category": "rru_unit",
+     "weight": 1
+    },
+    {
+     "category": "antenna_overview",
+     "weight": 0.3
+    }
+   ],
+   "location": {
+    "table": 16,
+    "row": 1,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 16,
+     "row": 0,
+     "cell": 0,
+     "text": "Sector 2 B"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 2,
+   "sub": "b",
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "module",
+    "sn",
+    "serial"
+   ],
+   "id": "rru_s2b_sn",
+   "label": "SN New Module Equipment Sector 2 B",
+   "section": "Installation Photo: RRU Installation",
+   "group": "RRU Installation, Sector 2 B",
+   "ordinal": 2,
+   "visual": [
+    {
+     "category": "rru_serial_label",
+     "weight": 1
+    },
+    {
+     "category": "antenna_serial_label",
+     "weight": 0.3
+    }
+   ],
+   "location": {
+    "table": 16,
+    "row": 1,
+    "cell": 1
+   },
+   "expect": [
+    {
+     "table": 16,
+     "row": 0,
+     "cell": 1,
+     "text": "SN New Module Equipment Sector 2 B"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 2,
+   "sub": "b",
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "bracket"
+   ],
+   "id": "rru_s2b_bracket",
+   "label": "RRU Bracket Installation Sector 2 B",
+   "section": "Installation Photo: RRU Installation",
+   "group": "RRU Installation, Sector 2 B",
+   "ordinal": 3,
+   "visual": [
+    {
+     "category": "rru_bracket",
+     "weight": 1
+    },
+    {
+     "category": "rru_unit",
+     "weight": 0.4
+    }
+   ],
+   "location": {
+    "table": 16,
+    "row": 3,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 16,
+     "row": 2,
+     "cell": 0,
+     "text": "RRU Bracket Installation Sector 2 B"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 3,
+   "sub": "a",
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "rru"
+   ],
+   "id": "rru_s3a_photo",
+   "label": "RRU photo, Sector 3 A",
+   "section": "Installation Photo: RRU Installation",
+   "group": "RRU Installation, Sector 3 A",
+   "ordinal": 1,
+   "visual": [
+    {
+     "category": "rru_unit",
+     "weight": 1
+    },
+    {
+     "category": "antenna_overview",
+     "weight": 0.3
+    }
+   ],
+   "location": {
+    "table": 18,
+    "row": 1,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 18,
+     "row": 0,
+     "cell": 0,
+     "text": "Sector 3 A"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 3,
+   "sub": "a",
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "module",
+    "sn",
+    "serial"
+   ],
+   "id": "rru_s3a_sn",
+   "label": "SN New Module Equipment Sector 3 A",
+   "section": "Installation Photo: RRU Installation",
+   "group": "RRU Installation, Sector 3 A",
+   "ordinal": 2,
+   "visual": [
+    {
+     "category": "rru_serial_label",
+     "weight": 1
+    },
+    {
+     "category": "antenna_serial_label",
+     "weight": 0.3
+    }
+   ],
+   "location": {
+    "table": 18,
+    "row": 1,
+    "cell": 1
+   },
+   "expect": [
+    {
+     "table": 18,
+     "row": 0,
+     "cell": 1,
+     "text": "SN New Module Equipment Sector 3 A"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 3,
+   "sub": "a",
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "bracket"
+   ],
+   "id": "rru_s3a_bracket",
+   "label": "RRU Bracket Installation Sector 3 A",
+   "section": "Installation Photo: RRU Installation",
+   "group": "RRU Installation, Sector 3 A",
+   "ordinal": 3,
+   "visual": [
+    {
+     "category": "rru_bracket",
+     "weight": 1
+    },
+    {
+     "category": "rru_unit",
+     "weight": 0.4
+    }
+   ],
+   "location": {
+    "table": 18,
+    "row": 3,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 18,
+     "row": 2,
+     "cell": 0,
+     "text": "RRU Bracket Installation Sector 3 A"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 3,
+   "sub": "b",
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "rru"
+   ],
+   "id": "rru_s3b_photo",
+   "label": "RRU photo, Sector 3 B",
+   "section": "Installation Photo: RRU Installation",
+   "group": "RRU Installation, Sector 3 B",
+   "ordinal": 1,
+   "visual": [
+    {
+     "category": "rru_unit",
+     "weight": 1
+    },
+    {
+     "category": "antenna_overview",
+     "weight": 0.3
+    }
+   ],
+   "location": {
+    "table": 19,
+    "row": 1,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 19,
+     "row": 0,
+     "cell": 0,
+     "text": "Sector 3 B"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 3,
+   "sub": "b",
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "module",
+    "sn",
+    "serial"
+   ],
+   "id": "rru_s3b_sn",
+   "label": "SN New Module Equipment Sector 3 B",
+   "section": "Installation Photo: RRU Installation",
+   "group": "RRU Installation, Sector 3 B",
+   "ordinal": 2,
+   "visual": [
+    {
+     "category": "rru_serial_label",
+     "weight": 1
+    },
+    {
+     "category": "antenna_serial_label",
+     "weight": 0.3
+    }
+   ],
+   "location": {
+    "table": 19,
+    "row": 1,
+    "cell": 1
+   },
+   "expect": [
+    {
+     "table": 19,
+     "row": 0,
+     "cell": 1,
+     "text": "SN New Module Equipment Sector 3 B"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 3,
+   "sub": "b",
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "bracket"
+   ],
+   "id": "rru_s3b_bracket",
+   "label": "RRU Bracket Installation Sector 3 B",
+   "section": "Installation Photo: RRU Installation",
+   "group": "RRU Installation, Sector 3 B",
+   "ordinal": 3,
+   "visual": [
+    {
+     "category": "rru_bracket",
+     "weight": 1
+    },
+    {
+     "category": "rru_unit",
+     "weight": 0.4
+    }
+   ],
+   "location": {
+    "table": 19,
+    "row": 3,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 19,
+     "row": 2,
+     "cell": 0,
+     "text": "RRU Bracket Installation Sector 3 B"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 1,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "azimuth",
+    "azimut"
+   ],
+   "id": "azimuth_s1",
+   "label": "Antenna Azimuth Sector 1",
+   "section": "Installation Photo: Antenna Azimuth",
+   "group": "Antenna Azimuth",
+   "ordinal": 1,
+   "visual": [
+    {
+     "category": "azimuth_or_compass_reading",
+     "weight": 1
+    },
+    {
+     "category": "antenna_overview",
+     "weight": 0.45
+    }
+   ],
+   "location": {
+    "table": 21,
+    "row": 1,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 21,
+     "row": 0,
+     "cell": 0,
+     "text": "Sector 1"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 2,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "azimuth",
+    "azimut"
+   ],
+   "id": "azimuth_s2",
+   "label": "Antenna Azimuth Sector 2",
+   "section": "Installation Photo: Antenna Azimuth",
+   "group": "Antenna Azimuth",
+   "ordinal": 2,
+   "visual": [
+    {
+     "category": "azimuth_or_compass_reading",
+     "weight": 1
+    },
+    {
+     "category": "antenna_overview",
+     "weight": 0.45
+    }
+   ],
+   "location": {
+    "table": 21,
+    "row": 1,
+    "cell": 1
+   },
+   "expect": [
+    {
+     "table": 21,
+     "row": 0,
+     "cell": 1,
+     "text": "Sector 2"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 3,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "azimuth",
+    "azimut"
+   ],
+   "id": "azimuth_s3",
+   "label": "Antenna Azimuth Sector 3",
+   "section": "Installation Photo: Antenna Azimuth",
+   "group": "Antenna Azimuth",
+   "ordinal": 3,
+   "visual": [
+    {
+     "category": "azimuth_or_compass_reading",
+     "weight": 1
+    },
+    {
+     "category": "antenna_overview",
+     "weight": 0.45
+    }
+   ],
+   "location": {
+    "table": 21,
+    "row": 3,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 21,
+     "row": 2,
+     "cell": 0,
+     "text": "Sector 3"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 1,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "mechanical",
+    "tilt"
+   ],
+   "id": "mechanical_s1",
+   "label": "Antenna Mechanical Sector 1",
+   "section": "Installation Photo: Antenna Mechanical",
+   "group": "Antenna Mechanical",
+   "ordinal": 1,
+   "visual": [
+    {
+     "category": "tilt_or_mechanical_reading",
+     "weight": 1
+    },
+    {
+     "category": "antenna_overview",
+     "weight": 0.45
+    }
+   ],
+   "location": {
+    "table": 23,
+    "row": 1,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 23,
+     "row": 0,
+     "cell": 0,
+     "text": "Sector 1"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 2,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "mechanical",
+    "tilt"
+   ],
+   "id": "mechanical_s2",
+   "label": "Antenna Mechanical Sector 2",
+   "section": "Installation Photo: Antenna Mechanical",
+   "group": "Antenna Mechanical",
+   "ordinal": 2,
+   "visual": [
+    {
+     "category": "tilt_or_mechanical_reading",
+     "weight": 1
+    },
+    {
+     "category": "antenna_overview",
+     "weight": 0.45
+    }
+   ],
+   "location": {
+    "table": 23,
+    "row": 1,
+    "cell": 1
+   },
+   "expect": [
+    {
+     "table": 23,
+     "row": 0,
+     "cell": 1,
+     "text": "Sector 2"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 3,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "template",
+   "hints": [
+    "mechanical",
+    "tilt"
+   ],
+   "id": "mechanical_s3",
+   "label": "Antenna Mechanical Sector 3",
+   "section": "Installation Photo: Antenna Mechanical",
+   "group": "Antenna Mechanical",
+   "ordinal": 3,
+   "visual": [
+    {
+     "category": "tilt_or_mechanical_reading",
+     "weight": 1
+    },
+    {
+     "category": "antenna_overview",
+     "weight": 0.45
+    }
+   ],
+   "location": {
+    "table": 23,
+    "row": 3,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 23,
+     "row": 2,
+     "cell": 0,
+     "text": "Sector 3"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 1,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "inferred",
+   "hints": [
+    "ground",
+    "earth"
+   ],
+   "id": "grounding_s1_1",
+   "label": "Grounding Installation Sector 1, photo 1 of 3",
+   "section": "Installation Photo: Grounding",
+   "group": "Grounding, Sector 1",
+   "ordinal": 1,
+   "visual": [
+    {
+     "category": "grounding_cables",
+     "weight": 1
+    }
+   ],
+   "location": {
+    "table": 25,
+    "row": 0,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 24,
+     "row": 0,
+     "cell": 0,
+     "text": "Grounding Installation Sector 1"
+    }
+   ],
+   "note": "The three cells are unlabeled in the template; order is by position (top-left, right, bottom-left)."
+  },
+  {
+   "required": true,
+   "sector": 1,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "inferred",
+   "hints": [
+    "ground",
+    "earth"
+   ],
+   "id": "grounding_s1_2",
+   "label": "Grounding Installation Sector 1, photo 2 of 3",
+   "section": "Installation Photo: Grounding",
+   "group": "Grounding, Sector 1",
+   "ordinal": 2,
+   "visual": [
+    {
+     "category": "grounding_cables",
+     "weight": 1
+    }
+   ],
+   "location": {
+    "table": 25,
+    "row": 0,
+    "cell": 1
+   },
+   "expect": [
+    {
+     "table": 24,
+     "row": 0,
+     "cell": 0,
+     "text": "Grounding Installation Sector 1"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 1,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "inferred",
+   "hints": [
+    "ground",
+    "earth"
+   ],
+   "id": "grounding_s1_3",
+   "label": "Grounding Installation Sector 1, photo 3 of 3",
+   "section": "Installation Photo: Grounding",
+   "group": "Grounding, Sector 1",
+   "ordinal": 3,
+   "visual": [
+    {
+     "category": "grounding_cables",
+     "weight": 1
+    }
+   ],
+   "location": {
+    "table": 25,
+    "row": 1,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 24,
+     "row": 0,
+     "cell": 0,
+     "text": "Grounding Installation Sector 1"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 2,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "inferred",
+   "hints": [
+    "ground",
+    "earth"
+   ],
+   "id": "grounding_s2_1",
+   "label": "Grounding Installation Sector 2, photo 1 of 3",
+   "section": "Installation Photo: Grounding",
+   "group": "Grounding, Sector 2",
+   "ordinal": 1,
+   "visual": [
+    {
+     "category": "grounding_cables",
+     "weight": 1
+    }
+   ],
+   "location": {
+    "table": 27,
+    "row": 0,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 26,
+     "row": 0,
+     "cell": 0,
+     "text": "Grounding Installation Sector 2"
+    }
+   ],
+   "note": "The three cells are unlabeled in the template; order is by position (top-left, right, bottom-left)."
+  },
+  {
+   "required": true,
+   "sector": 2,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "inferred",
+   "hints": [
+    "ground",
+    "earth"
+   ],
+   "id": "grounding_s2_2",
+   "label": "Grounding Installation Sector 2, photo 2 of 3",
+   "section": "Installation Photo: Grounding",
+   "group": "Grounding, Sector 2",
+   "ordinal": 2,
+   "visual": [
+    {
+     "category": "grounding_cables",
+     "weight": 1
+    }
+   ],
+   "location": {
+    "table": 27,
+    "row": 0,
+    "cell": 1
+   },
+   "expect": [
+    {
+     "table": 26,
+     "row": 0,
+     "cell": 0,
+     "text": "Grounding Installation Sector 2"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 2,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "inferred",
+   "hints": [
+    "ground",
+    "earth"
+   ],
+   "id": "grounding_s2_3",
+   "label": "Grounding Installation Sector 2, photo 3 of 3",
+   "section": "Installation Photo: Grounding",
+   "group": "Grounding, Sector 2",
+   "ordinal": 3,
+   "visual": [
+    {
+     "category": "grounding_cables",
+     "weight": 1
+    }
+   ],
+   "location": {
+    "table": 27,
+    "row": 1,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 26,
+     "row": 0,
+     "cell": 0,
+     "text": "Grounding Installation Sector 2"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 3,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "inferred",
+   "hints": [
+    "ground",
+    "earth"
+   ],
+   "id": "grounding_s3_1",
+   "label": "Grounding Installation Sector 3, photo 1 of 3",
+   "section": "Installation Photo: Grounding",
+   "group": "Grounding, Sector 3",
+   "ordinal": 1,
+   "visual": [
+    {
+     "category": "grounding_cables",
+     "weight": 1
+    }
+   ],
+   "location": {
+    "table": 29,
+    "row": 0,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 28,
+     "row": 0,
+     "cell": 0,
+     "text": "Grounding Installation Sector 3"
+    }
+   ],
+   "note": "The three cells are unlabeled in the template; order is by position (top-left, right, bottom-left)."
+  },
+  {
+   "required": true,
+   "sector": 3,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "inferred",
+   "hints": [
+    "ground",
+    "earth"
+   ],
+   "id": "grounding_s3_2",
+   "label": "Grounding Installation Sector 3, photo 2 of 3",
+   "section": "Installation Photo: Grounding",
+   "group": "Grounding, Sector 3",
+   "ordinal": 2,
+   "visual": [
+    {
+     "category": "grounding_cables",
+     "weight": 1
+    }
+   ],
+   "location": {
+    "table": 29,
+    "row": 0,
+    "cell": 1
+   },
+   "expect": [
+    {
+     "table": 28,
+     "row": 0,
+     "cell": 0,
+     "text": "Grounding Installation Sector 3"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": 3,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "inferred",
+   "hints": [
+    "ground",
+    "earth"
+   ],
+   "id": "grounding_s3_3",
+   "label": "Grounding Installation Sector 3, photo 3 of 3",
+   "section": "Installation Photo: Grounding",
+   "group": "Grounding, Sector 3",
+   "ordinal": 3,
+   "visual": [
+    {
+     "category": "grounding_cables",
+     "weight": 1
+    }
+   ],
+   "location": {
+    "table": 29,
+    "row": 1,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 28,
+     "row": 0,
+     "cell": 0,
+     "text": "Grounding Installation Sector 3"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": null,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "inferred",
+   "hints": [
+    "ground",
+    "earth",
+    "bbu"
+   ],
+   "id": "grounding_bbu_1",
+   "label": "Grounding Installation at BBU, photo 1 of 4",
+   "section": "Installation Photo: Grounding",
+   "group": "Grounding at BBU",
+   "ordinal": 1,
+   "visual": [
+    {
+     "category": "grounding_cables",
+     "weight": 1
+    }
+   ],
+   "location": {
+    "table": 31,
+    "row": 0,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 30,
+     "row": 0,
+     "cell": 0,
+     "text": "Grounding Installation at BBU"
+    }
+   ],
+   "note": "Four unlabeled cells in a 2x2 grid; order is by position (reading order)."
+  },
+  {
+   "required": true,
+   "sector": null,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "inferred",
+   "hints": [
+    "ground",
+    "earth",
+    "bbu"
+   ],
+   "id": "grounding_bbu_2",
+   "label": "Grounding Installation at BBU, photo 2 of 4",
+   "section": "Installation Photo: Grounding",
+   "group": "Grounding at BBU",
+   "ordinal": 2,
+   "visual": [
+    {
+     "category": "grounding_cables",
+     "weight": 1
+    }
+   ],
+   "location": {
+    "table": 31,
+    "row": 0,
+    "cell": 1
+   },
+   "expect": [
+    {
+     "table": 30,
+     "row": 0,
+     "cell": 0,
+     "text": "Grounding Installation at BBU"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": null,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "inferred",
+   "hints": [
+    "ground",
+    "earth",
+    "bbu"
+   ],
+   "id": "grounding_bbu_3",
+   "label": "Grounding Installation at BBU, photo 3 of 4",
+   "section": "Installation Photo: Grounding",
+   "group": "Grounding at BBU",
+   "ordinal": 3,
+   "visual": [
+    {
+     "category": "grounding_cables",
+     "weight": 1
+    }
+   ],
+   "location": {
+    "table": 31,
+    "row": 1,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 30,
+     "row": 0,
+     "cell": 0,
+     "text": "Grounding Installation at BBU"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": null,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "inferred",
+   "hints": [
+    "ground",
+    "earth",
+    "bbu"
+   ],
+   "id": "grounding_bbu_4",
+   "label": "Grounding Installation at BBU, photo 4 of 4",
+   "section": "Installation Photo: Grounding",
+   "group": "Grounding at BBU",
+   "ordinal": 4,
+   "visual": [
+    {
+     "category": "grounding_cables",
+     "weight": 1
+    }
+   ],
+   "location": {
+    "table": 31,
+    "row": 1,
+    "cell": 1
+   },
+   "expect": [
+    {
+     "table": 30,
+     "row": 0,
+     "cell": 0,
+     "text": "Grounding Installation at BBU"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": null,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "inferred",
+   "hints": [
+    "gps"
+   ],
+   "id": "gps_1",
+   "label": "GPS Installation, photo 1 of 4",
+   "section": "Installation Photo: GPS",
+   "group": "GPS Installation",
+   "ordinal": 1,
+   "visual": [
+    {
+     "category": "gps_unit",
+     "weight": 1
+    },
+    {
+     "category": "antenna_overview",
+     "weight": 0.15
+    }
+   ],
+   "location": {
+    "table": 33,
+    "row": 0,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 32,
+     "row": 0,
+     "cell": 0,
+     "text": "GPS Installation"
+    }
+   ],
+   "note": "Four unlabeled cells in a 2x2 grid; order is by position (reading order)."
+  },
+  {
+   "required": true,
+   "sector": null,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "inferred",
+   "hints": [
+    "gps"
+   ],
+   "id": "gps_2",
+   "label": "GPS Installation, photo 2 of 4",
+   "section": "Installation Photo: GPS",
+   "group": "GPS Installation",
+   "ordinal": 2,
+   "visual": [
+    {
+     "category": "gps_unit",
+     "weight": 1
+    },
+    {
+     "category": "antenna_overview",
+     "weight": 0.15
+    }
+   ],
+   "location": {
+    "table": 33,
+    "row": 0,
+    "cell": 1
+   },
+   "expect": [
+    {
+     "table": 32,
+     "row": 0,
+     "cell": 0,
+     "text": "GPS Installation"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": null,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "inferred",
+   "hints": [
+    "gps"
+   ],
+   "id": "gps_3",
+   "label": "GPS Installation, photo 3 of 4",
+   "section": "Installation Photo: GPS",
+   "group": "GPS Installation",
+   "ordinal": 3,
+   "visual": [
+    {
+     "category": "gps_unit",
+     "weight": 1
+    },
+    {
+     "category": "antenna_overview",
+     "weight": 0.15
+    }
+   ],
+   "location": {
+    "table": 33,
+    "row": 1,
+    "cell": 0
+   },
+   "expect": [
+    {
+     "table": 32,
+     "row": 0,
+     "cell": 0,
+     "text": "GPS Installation"
+    }
+   ]
+  },
+  {
+   "required": true,
+   "sector": null,
+   "sub": null,
+   "mode": "fixed",
+   "imageIndex": 0,
+   "labelConfidence": "inferred",
+   "hints": [
+    "gps"
+   ],
+   "id": "gps_4",
+   "label": "GPS Installation, photo 4 of 4",
+   "section": "Installation Photo: GPS",
+   "group": "GPS Installation",
+   "ordinal": 4,
+   "visual": [
+    {
+     "category": "gps_unit",
+     "weight": 1
+    },
+    {
+     "category": "antenna_overview",
+     "weight": 0.15
+    }
+   ],
+   "location": {
+    "table": 33,
+    "row": 1,
+    "cell": 1
+   },
+   "expect": [
+    {
+     "table": 32,
+     "row": 0,
+     "cell": 0,
+     "text": "GPS Installation"
+    }
+   ]
+  }
+ ],
+ "fields": [
+  {
+   "required": true,
+   "id": "siteId",
+   "label": "Site ID",
+   "section": "Cover / Installation header",
+   "type": "text",
+   "hint": "Appears on the cover (page 1) and on the Installation Photo header."
+  },
+  {
+   "required": true,
+   "id": "siteName",
+   "label": "Site Name",
+   "section": "Cover / Installation header",
+   "type": "text"
+  },
+  {
+   "required": true,
+   "id": "region",
+   "label": "Region",
+   "section": "Cover",
+   "type": "text"
+  },
+  {
+   "required": true,
+   "id": "siteAddress",
+   "label": "Site Address",
+   "section": "Cover",
+   "type": "multiline"
+  },
+  {
+   "required": true,
+   "id": "longitude",
+   "label": "Longitude",
+   "section": "Cover",
+   "type": "longitude",
+   "hint": "Decimal degrees, e.g. 106.80172"
+  },
+  {
+   "required": true,
+   "id": "latitude",
+   "label": "Latitude",
+   "section": "Cover",
+   "type": "latitude",
+   "hint": "Decimal degrees, e.g. -6.19574"
+  },
+  {
+   "required": true,
+   "id": "btsType",
+   "label": "BTS Type",
+   "section": "Cover",
+   "type": "text"
+  },
+  {
+   "required": true,
+   "id": "sow",
+   "label": "SOW",
+   "section": "Cover",
+   "type": "text"
+  },
+  {
+   "required": true,
+   "id": "poNumber",
+   "label": "PO Number",
+   "section": "Cover",
+   "type": "multiline",
+   "hint": "Free text; the template cell is a Word mail-merge field that will be replaced by this text."
+  },
+  {
+   "required": true,
+   "id": "band",
+   "label": "Band",
+   "section": "Installation header",
+   "type": "text"
+  },
+  {
+   "required": true,
+   "id": "detailSow",
+   "label": "Detail SOW",
+   "section": "Installation header",
+   "type": "text"
+  },
+  {
+   "required": true,
+   "id": "height_s1",
+   "label": "Antenna Height Sector 1 (m)",
+   "section": "Antenna parameters (page 3)",
+   "type": "number",
+   "min": 0,
+   "max": 200,
+   "sector": 1
+  },
+  {
+   "required": true,
+   "id": "height_s2",
+   "label": "Antenna Height Sector 2 (m)",
+   "section": "Antenna parameters (page 3)",
+   "type": "number",
+   "min": 0,
+   "max": 200,
+   "sector": 2
+  },
+  {
+   "required": true,
+   "id": "height_s3",
+   "label": "Antenna Height Sector 3 (m)",
+   "section": "Antenna parameters (page 3)",
+   "type": "number",
+   "min": 0,
+   "max": 200,
+   "sector": 3
+  },
+  {
+   "required": true,
+   "id": "azimuth_s1",
+   "label": "Azimuth Antenna Sector 1 (degrees)",
+   "section": "Antenna parameters (page 3)",
+   "type": "number",
+   "min": 0,
+   "max": 360,
+   "sector": 1,
+   "hint": "Numeric design value entered by you. Not read from photos."
+  },
+  {
+   "required": true,
+   "id": "azimuth_s2",
+   "label": "Azimuth Antenna Sector 2 (degrees)",
+   "section": "Antenna parameters (page 3)",
+   "type": "number",
+   "min": 0,
+   "max": 360,
+   "sector": 2,
+   "hint": "Numeric design value entered by you. Not read from photos."
+  },
+  {
+   "required": true,
+   "id": "azimuth_s3",
+   "label": "Azimuth Antenna Sector 3 (degrees)",
+   "section": "Antenna parameters (page 3)",
+   "type": "number",
+   "min": 0,
+   "max": 360,
+   "sector": 3,
+   "hint": "Numeric design value entered by you. Not read from photos."
+  },
+  {
+   "required": true,
+   "id": "mechanical_s1",
+   "label": "Mechanical Antenna Sector 1 (degrees)",
+   "section": "Antenna parameters (page 3)",
+   "type": "number",
+   "min": -90,
+   "max": 90,
+   "sector": 1
+  },
+  {
+   "required": true,
+   "id": "mechanical_s2",
+   "label": "Mechanical Antenna Sector 2 (degrees)",
+   "section": "Antenna parameters (page 3)",
+   "type": "number",
+   "min": -90,
+   "max": 90,
+   "sector": 2
+  },
+  {
+   "required": true,
+   "id": "mechanical_s3",
+   "label": "Mechanical Antenna Sector 3 (degrees)",
+   "section": "Antenna parameters (page 3)",
+   "type": "number",
+   "min": -90,
+   "max": 90,
+   "sector": 3
+  },
+  {
+   "required": true,
+   "id": "obstacle_s1",
+   "label": "Have Obstacle in Front Antenna, Sector 1",
+   "section": "Antenna Installation (page 5+)",
+   "type": "yesno",
+   "sector": 1
+  },
+  {
+   "required": true,
+   "id": "obstacle_s2",
+   "label": "Have Obstacle in Front Antenna, Sector 2",
+   "section": "Antenna Installation (page 5+)",
+   "type": "yesno",
+   "sector": 2
+  },
+  {
+   "required": true,
+   "id": "obstacle_s3",
+   "label": "Have Obstacle in Front Antenna, Sector 3",
+   "section": "Antenna Installation (page 5+)",
+   "type": "yesno",
+   "sector": 3
+  }
+ ],
+ "cellWrites": [
+  {
+   "id": "cover_0",
+   "table": 1,
+   "row": 0,
+   "cell": 2,
+   "value": {
+    "field": "siteId"
+   },
+   "expect": [
+    {
+     "table": 1,
+     "row": 0,
+     "cell": 0,
+     "text": "Site ID"
+    }
+   ]
+  },
+  {
+   "id": "cover_1",
+   "table": 1,
+   "row": 1,
+   "cell": 2,
+   "value": {
+    "field": "siteName"
+   },
+   "expect": [
+    {
+     "table": 1,
+     "row": 1,
+     "cell": 0,
+     "text": "Site Name"
+    }
+   ]
+  },
+  {
+   "id": "cover_2",
+   "table": 1,
+   "row": 2,
+   "cell": 2,
+   "value": {
+    "field": "region"
+   },
+   "expect": [
+    {
+     "table": 1,
+     "row": 2,
+     "cell": 0,
+     "text": "Region"
+    }
+   ]
+  },
+  {
+   "id": "cover_3",
+   "table": 1,
+   "row": 3,
+   "cell": 2,
+   "value": {
+    "field": "siteAddress"
+   },
+   "expect": [
+    {
+     "table": 1,
+     "row": 3,
+     "cell": 0,
+     "text": "Site Address"
+    }
+   ]
+  },
+  {
+   "id": "cover_4",
+   "table": 1,
+   "row": 4,
+   "cell": 2,
+   "value": {
+    "join": {
+     "fields": [
+      "longitude",
+      "latitude"
+     ],
+     "sep": " / ",
+     "suffix": ""
+    }
+   },
+   "expect": [
+    {
+     "table": 1,
+     "row": 4,
+     "cell": 0,
+     "text": "Longitude / Latitude"
+    }
+   ]
+  },
+  {
+   "id": "cover_5",
+   "table": 1,
+   "row": 5,
+   "cell": 2,
+   "value": {
+    "field": "btsType"
+   },
+   "expect": [
+    {
+     "table": 1,
+     "row": 5,
+     "cell": 0,
+     "text": "BTS Type"
+    }
+   ]
+  },
+  {
+   "id": "cover_6",
+   "table": 1,
+   "row": 6,
+   "cell": 2,
+   "value": {
+    "field": "sow"
+   },
+   "expect": [
+    {
+     "table": 1,
+     "row": 6,
+     "cell": 0,
+     "text": "SOW"
+    }
+   ]
+  },
+  {
+   "id": "cover_7",
+   "table": 1,
+   "row": 7,
+   "cell": 2,
+   "value": {
+    "field": "poNumber"
+   },
+   "expect": [
+    {
+     "table": 1,
+     "row": 7,
+     "cell": 0,
+     "text": "PO Number"
+    }
+   ]
+  },
+  {
+   "id": "install_header_0",
+   "table": 5,
+   "row": 0,
+   "cell": 2,
+   "value": {
+    "field": "siteId"
+   },
+   "expect": [
+    {
+     "table": 5,
+     "row": 0,
+     "cell": 0,
+     "text": "Site ID"
+    }
+   ]
+  },
+  {
+   "id": "install_header_1",
+   "table": 5,
+   "row": 1,
+   "cell": 2,
+   "value": {
+    "field": "siteName"
+   },
+   "expect": [
+    {
+     "table": 5,
+     "row": 1,
+     "cell": 0,
+     "text": "Site Name"
+    }
+   ]
+  },
+  {
+   "id": "install_header_2",
+   "table": 5,
+   "row": 2,
+   "cell": 2,
+   "value": {
+    "field": "band"
+   },
+   "expect": [
+    {
+     "table": 5,
+     "row": 2,
+     "cell": 0,
+     "text": "Band"
+    }
+   ]
+  },
+  {
+   "id": "install_header_3",
+   "table": 5,
+   "row": 3,
+   "cell": 2,
+   "value": {
+    "field": "detailSow"
+   },
+   "expect": [
+    {
+     "table": 5,
+     "row": 3,
+     "cell": 0,
+     "text": "Detail SOW"
+    }
+   ]
+  },
+  {
+   "id": "loc_height",
+   "table": 4,
+   "row": 2,
+   "cell": 1,
+   "value": {
+    "join": {
+     "fields": [
+      "height_s1",
+      "height_s2",
+      "height_s3"
+     ],
+     "sep": " / ",
+     "suffix": ""
+    }
+   },
+   "expect": [
+    {
+     "table": 4,
+     "row": 2,
+     "cell": 0,
+     "text": "Antenna Height ( m )"
+    }
+   ]
+  },
+  {
+   "id": "loc_azimuth",
+   "table": 4,
+   "row": 3,
+   "cell": 1,
+   "value": {
+    "join": {
+     "fields": [
+      "azimuth_s1",
+      "azimuth_s2",
+      "azimuth_s3"
+     ],
+     "sep": "/",
+     "suffix": ""
+    }
+   },
+   "expect": [
+    {
+     "table": 4,
+     "row": 3,
+     "cell": 0,
+     "text": "Azimuth Antenna ( * )"
+    }
+   ]
+  },
+  {
+   "id": "loc_mechanical",
+   "table": 4,
+   "row": 4,
+   "cell": 1,
+   "value": {
+    "join": {
+     "fields": [
+      "mechanical_s1",
+      "mechanical_s2",
+      "mechanical_s3"
+     ],
+     "sep": " / ",
+     "suffix": "°"
+    }
+   },
+   "expect": [
+    {
+     "table": 4,
+     "row": 4,
+     "cell": 0,
+     "text": "Mechanical Antenna"
+    }
+   ]
+  },
+  {
+   "id": "obstacle_s1",
+   "table": 8,
+   "row": 2,
+   "cell": 1,
+   "value": {
+    "field": "obstacle_s1",
+    "upper": true
+   },
+   "expect": [
+    {
+     "table": 8,
+     "row": 2,
+     "cell": 0,
+     "text": "Have Obstacle in Front Antenna"
+    }
+   ]
+  },
+  {
+   "id": "obstacle_s2",
+   "table": 8,
+   "row": 5,
+   "cell": 1,
+   "value": {
+    "field": "obstacle_s2",
+    "upper": true
+   },
+   "expect": [
+    {
+     "table": 8,
+     "row": 5,
+     "cell": 0,
+     "text": "Have Obstacle in Front Antenna"
+    }
+   ]
+  },
+  {
+   "id": "obstacle_s3",
+   "table": 8,
+   "row": 8,
+   "cell": 1,
+   "value": {
+    "field": "obstacle_s3",
+    "upper": true
+   },
+   "expect": [
+    {
+     "table": 8,
+     "row": 8,
+     "cell": 0,
+     "text": "Have Obstacle in Front Antenna"
+    }
+   ]
+  }
+ ]
+}

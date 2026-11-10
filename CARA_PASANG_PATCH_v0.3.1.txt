@@ -1,0 +1,17 @@
+PATCH v0.3.1 (file kecil, bukan proyek lengkap)
+
+Isi: tombol START_QC.bat, pengaman template (menolak sel foto baru yang belum dikenal
+supaya foto contoh Nokia tidak bocor), tombol "Copy problem report", dokumen
+docs\PAKAI_SEHARI_HARI.md.
+
+CARA PASANG
+1. Proyek v0.3 lo ada di folder bernama:  indohr-qc-workspace-v0.3
+   Simpan zip patch ini di folder DI ATAS-nya (satu tempat dengan folder itu).
+   Contoh: kalau proyek lo di D:\indohr-qc-workspace-v0.3 maka zip ini taruh di D:\
+2. Tutup aplikasi dulu (jendela hitam / terminal Ctrl+C).
+3. Klik kanan zip patch ini -> WinRAR -> "Extract here" -> kalau ditanya replace, pilih "Yes to all".
+4. Tidak perlu npm install lagi. Jalankan seperti biasa (klik dua kali START_QC.bat).
+5. Cek: pojok kiri atas aplikasi harus tertulis "v0.3.1".
+
+Kalau nama folder proyek lo BEDA, rename dulu jadi indohr-qc-workspace-v0.3, atau salin file-file di zip ini
+ke folder proyek lo dengan path yang sama.

@@ -1,0 +1,15 @@
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+.tsbuild-node
+vite.config.js
+vite.config.d.ts
+.vercel
+.DS_Store
+# The Nokia ATP template contains example data from a real site. Do not publish it to a public repository.
+templates/*.docx
