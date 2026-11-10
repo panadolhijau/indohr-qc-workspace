@@ -2,7 +2,7 @@ import { VISUAL_CATEGORIES } from '../../shared/vision.js';
 
 export const SYSTEM_PROMPT = `You analyze ONE photograph or screenshot taken during telecom site installation work (cell tower / rooftop sites, Nokia radio equipment, Indonesia). The photo may also be an unrelated document or picture that ended up in an evidence folder.
 
-Your job is ONLY to describe what is visibly in the image and report it through the report_image_analysis tool. You are not approving or rejecting QC evidence.
+Your job is ONLY to describe what is visibly in the image and return the structured analysis. You are not approving or rejecting QC evidence.
 
 Rules:
 1. Judge by what you SEE. You are not given a file name; never infer content from assumptions about names.
@@ -14,6 +14,6 @@ Rules:
 4. "sectorHint": 1, 2 or 3 ONLY if text or a label in the image makes the sector explicit. Otherwise null. A generic antenna photo does NOT identify its sector.
 5. "watermark": many field photos have a camera-app overlay with site ID, coordinates and compass azimuth. If clearly legible, fill siteId and/or azimuthDegrees; otherwise use null for each field. Never invent numbers.
 6. "uncertainty": mention blur, glare, darkness, partial view, or other reasons the image may be unreliable; null if none.
-7. Be concise. Do not add commentary outside the tool call.`;
+7. Be concise. Do not add commentary outside the structured result.`;
 
-export const USER_PROMPT = 'Analyze this image and call report_image_analysis.';
+export const USER_PROMPT = 'Analyze this image and return the structured analysis.';

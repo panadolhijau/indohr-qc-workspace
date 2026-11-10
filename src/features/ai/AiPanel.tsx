@@ -12,6 +12,7 @@ export function AiPanel({ ai }: { ai: AiController }) {
   const st = ai.status;
   const unavailable = st === null || (st !== 'loading' && !st.configured);
   const pending = ai.imagesFor('pending').length;
+  const isGemini = st !== null && st !== 'loading' && st.provider === 'gemini';
   const est = estimateRange(pending);
 
   return (
@@ -123,7 +124,8 @@ export function AiPanel({ ai }: { ai: AiController }) {
 
           {ai.summary && !ai.summary.aborted && (
             <div style={{ fontSize: 12.5, color: 'var(--text-secondary)', marginTop: 10 }}>
-              Last run: {ai.summary.done} done, {ai.summary.failed} failed. Reported usage: {ai.summary.usage.inputTokens.toLocaleString()} input + {ai.summary.usage.outputTokens.toLocaleString()} output tokens, about {formatUsd(costOf(ai.summary.usage))} at list price (estimate).
+              Last run: {ai.summary.done} done, {ai.summary.failed} failed. Reported usage: {ai.summary.usage.inputTokens.toLocaleString()} input + {ai.summary.usage.outputTokens.toLocaleString()} output tokens
+              {isGemini ? ' (quota use; billing depends on the Google AI Studio project tier).' : `, about ${formatUsd(costOf(ai.summary.usage))} at list price (estimate).`}
             </div>
           )}
         </>
@@ -140,13 +142,27 @@ export function AiPanel({ ai }: { ai: AiController }) {
           }}
         >
           <p style={{ marginTop: 0 }}>
-            <strong>{pending}</strong> photo{pending === 1 ? '' : 's'} will be resized to at most {ai.maxEdge} px and sent through this application's server to the AI provider for analysis. This may incur charges on the API account.
+            <strong>{pending}</strong> photo{pending === 1 ? '' : 's'} will be resized to at most {ai.maxEdge} px and sent through this application's server to the AI provider for analysis.
           </p>
-          <ul style={{ paddingLeft: 18 }}>
-            <li>Rough cost range: <strong>{formatUsd(est.low)} to {formatUsd(est.high)}</strong>. This is an estimate based on list prices of {PRICES.checked}; actual usage is shown afterwards.</li>
-            <li>Sent: the resized image only. Not sent: the ZIP, file names, PDFs, spreadsheets, or anything you typed.</li>
-            <li>Photos analysed before (same file content) are reused and cost nothing.</li>
-          </ul>
+          {isGemini ? (
+            <div className="notice notice-warning" role="note">
+              <ShieldAlert size={15} style={{ flexShrink: 0, marginTop: 2 }} />
+              <div>
+                <strong>Gemini Free Tier privacy and quota warning.</strong> Google may use content submitted on its unpaid tier to improve products, and human reviewers may process it. Use only synthetic or explicitly non-confidential images for this test. Never send internal site photos, personal data, or confidential material. Free quota is limited; if this project is billed or configured for a paid tier, charges may apply.
+                <ul style={{ paddingLeft: 18, marginBottom: 0 }}>
+                  <li>No reliable per-image price estimate is available for this configuration; check Google AI Studio usage and quota.</li>
+                  <li>Only the resized image is sent. The ZIP, file name, PDFs, spreadsheets, and typed ATP fields are not sent.</li>
+                  <li>Photos analysed before (same file content and model) are reused from the local cache.</li>
+                </ul>
+              </div>
+            </div>
+          ) : (
+            <ul style={{ paddingLeft: 18 }}>
+              <li>Rough cost range: <strong>{formatUsd(est.low)} to {formatUsd(est.high)}</strong>. This is an estimate based on list prices of {PRICES.checked}; actual usage is shown afterwards.</li>
+              <li>Sent: the resized image only. Not sent: the ZIP, file names, PDFs, spreadsheets, or anything you typed.</li>
+              <li>Photos analysed before (same file content) are reused and cost nothing.</li>
+            </ul>
+          )}
         </ConfirmDialog>
       )}
     </div>

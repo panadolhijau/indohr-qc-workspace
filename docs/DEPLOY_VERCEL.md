@@ -1,12 +1,12 @@
 # Deploying to Vercel
 
-**Status: not verified on a live Vercel deployment.** I could not deploy from my environment. What was verified: the production build succeeds, the `/api` handlers are covered by unit tests with a fake provider, and the same handlers run in the local dev server. Treat your first deployment as the real test and expect to adjust something.
+**Status:** the original Anthropic deployment is live. The Gemini Free Tier path is an optional Preview-only test integration; automated tests use fake provider responses and do not call external AI APIs.
 
 ## Architecture on Vercel
 
 ```
-Browser (React, static files)  --/api/analyze, /api/status-->  Vercel Functions (api/*.ts)  --HTTPS-->  Anthropic API
-        |                                                          (key in Vercel env vars)
+Browser (React, static files)  --/api/analyze, /api/status-->  Vercel Functions (api/*.ts)  --HTTPS-->  Anthropic or Gemini API
+        |                                                          (selected provider's key in Vercel env vars)
         +-- ZIP, review state, Word generation: all in the browser
 ```
 
@@ -19,12 +19,25 @@ Browser (React, static files)  --/api/analyze, /api/status-->  Vercel Functions 
 
 1. Put the project on GitHub (a **private** repository). `templates/*.docx` and `.env*` are git-ignored on purpose.
 2. In Vercel: **Add New, Project**, import the repository. Framework preset: Vite. Build `npm run build`, output `dist` (already in `vercel.json`).
-3. **Settings, Environment Variables** (Production): 
+3. For Anthropic, **Settings, Environment Variables** (Production):
    - `ANTHROPIC_API_KEY` = your key
    - `QC_ACCESS_TOKEN` = a long random value (24+ characters). **Required**: the deployed server refuses to analyse without it.
    - optional `ANTHROPIC_MODEL`
 4. Deploy. Open the site. In the AI panel enter the access code (the same `QC_ACCESS_TOKEN`) and press **Test connection**.
 5. Strongly recommended: enable Vercel **Deployment Protection** (password or Vercel Authentication) so only your team can open the site at all.
+
+## Gemini Free Tier test (Preview only)
+
+This optional path is intended **only for testing with synthetic or explicitly non-confidential images**. Google's unpaid Gemini API terms say submitted content may be used to improve products and may be reviewed by people. Do not send internal site photos, personal information, or confidential material through the Free Tier.
+
+1. Create a Gemini API key in [Google AI Studio](https://aistudio.google.com/apikey). Confirm the project is on the unpaid/free tier. Keep billing disabled if you want requests to stop at free quota limits instead of potentially incurring paid usage.
+2. In Vercel **Settings → Environment Variables**, add these variables for **Preview only**, not Production:
+   - `VISION_PROVIDER` = `gemini`
+   - `GEMINI_API_KEY` = your Google AI Studio key
+   - `QC_ACCESS_TOKEN` = a separate long random value (24+ characters)
+3. Push the Gemini integration branch to GitHub. Open its Vercel Preview deployment (not the Production domain), enter the access token in the AI panel, and press **Test connection**. It sends a generated synthetic gradient image.
+4. For an image-classifier smoke test, use only the synthetic sample archive. Its pattern images test the request/response path, not recognition accuracy for telecom equipment.
+5. Free quota and eligible models can change. If quota is exhausted, requests may fail until quota resets. The UI warns that billing depends on the Google project tier.
 
 ## Limits and things to know
 

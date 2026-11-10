@@ -15,7 +15,7 @@ import { z } from 'zod';
 
 /** Bump when the taxonomy or prompt changes meaningfully, so cached results are not reused across incompatible versions. */
 export const TAXONOMY_VERSION = 'tax-1';
-export const PROMPT_VERSION = 'prompt-1';
+export const PROMPT_VERSION = 'prompt-2';
 
 export const VISUAL_CATEGORIES = [
   'tower_overview', // lattice/monopole tower structure seen as a whole

@@ -27,6 +27,17 @@ describe('GET /api/status', () => {
     expect(JSON.stringify(s)).not.toContain(KEY);
     expect(s.model).toBe('claude-haiku-5-5');
   });
+  it('reports the selected Gemini provider without exposing its key', async () => {
+    const key = 'AIza-test-gemini-secret';
+    const s = (await handleStatus({ VISION_PROVIDER: 'gemini', GEMINI_API_KEY: key }).json()) as StatusResponse;
+    expect(s).toMatchObject({ configured: true, provider: 'gemini', model: 'gemini-3.6-flash' });
+    expect(JSON.stringify(s)).not.toContain(key);
+  });
+  it('reports a missing Gemini key with the correct variable name', async () => {
+    const s = (await handleStatus({ VISION_PROVIDER: 'gemini' }).json()) as StatusResponse;
+    expect(s).toMatchObject({ configured: false, provider: 'gemini' });
+    expect(s.unavailableReason).toMatch(/GEMINI_API_KEY/);
+  });
   it('a deployed server without QC_ACCESS_TOKEN refuses to be an open proxy', async () => {
     const s = (await handleStatus({ ANTHROPIC_API_KEY: KEY, VERCEL: '1' }).json()) as StatusResponse;
     expect(s.configured).toBe(false);
@@ -74,6 +85,27 @@ describe('POST /api/analyze: configuration and access', () => {
 
 describe('POST /api/analyze: provider interaction (mocked, free)', () => {
   const env = { ANTHROPIC_API_KEY: KEY };
+
+  it('uses the Gemini provider only when selected and configured', async () => {
+    const key = 'AIza-test-gemini-secret';
+    const f = vi.fn(async () => new Response(JSON.stringify({
+      candidates: [{ content: { parts: [{ text: JSON.stringify(GOOD) }] } }],
+      usageMetadata: { promptTokenCount: 1000, candidatesTokenCount: 120 },
+    }), { status: 200 }));
+    const res = await handleAnalyze(req(BODY), { VISION_PROVIDER: 'gemini', GEMINI_API_KEY: key }, { fetchImpl: f });
+    const [url, init] = f.mock.calls[0] as unknown as [string, RequestInit];
+    expect(url).toBe('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:generateContent');
+    expect((init.headers as Record<string, string>)['x-goog-api-key']).toBe(key);
+    expect(res.status).toBe(200);
+    expect(await json(res)).toMatchObject({ ok: true, analysis: GOOD, usage: { inputTokens: 1000, outputTokens: 120 } });
+  });
+
+  it('requires an access token for a Gemini deployment too', async () => {
+    const f = vi.fn();
+    const res = await handleAnalyze(req(BODY), { VISION_PROVIDER: 'gemini', GEMINI_API_KEY: 'AIza-test', VERCEL: '1' }, { fetchImpl: f });
+    expect(res.status).toBe(503);
+    expect(f).not.toHaveBeenCalled();
+  });
 
   it('sends the key only to the provider, in a header; sends only the image; thinking off; forced tool; no file name', async () => {
     const f = providerOk();

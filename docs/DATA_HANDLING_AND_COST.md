@@ -5,7 +5,7 @@
 | Data | Where it goes | When |
 |---|---|---|
 | The ZIP and every file in it | Stays in the browser tab (read with JSZip). Never uploaded as a whole. | Always local |
-| **Photos**, one request each, resized to at most 768/1024/1536 px (default 1024) and re-encoded as JPEG | Browser, then **this application's own server** (`/api/analyze`: your PC while developing, a Vercel Function when deployed), then the **AI provider** (Anthropic API) | **Only after you press "Analyse" and confirm the dialog.** Never on upload. |
+| **Photos**, one request each, resized to at most 768/1024/1536 px (default 1024) and re-encoded as JPEG | Browser, then **this application's own server** (`/api/analyze`: your PC while developing, a Vercel Function when deployed), then the configured AI provider (Anthropic or Gemini) | **Only after you press "Analyse" and confirm the dialog.** Never on upload. |
 | File names and folder paths | Not sent. Only an opaque id (`e12_ab34...`) travels with the image. | n/a |
 | PDFs, spreadsheets, other files | Not sent. Not analysed in this version. | n/a |
 | Your decisions and typed ATP fields | Saved in this browser's local storage. Not sent anywhere. | Auto-save |
@@ -15,23 +15,27 @@
 
 The application server does not store images and does not log image contents, keys or tokens. It logs nothing about request bodies.
 
-**Retention at the provider.** Photos sent for analysis are subject to the provider's terms. I have not verified Anthropic's current retention and training terms for the API and will not state them from memory. Before sending real Nokia/IndoHR photos, read Anthropic's current commercial terms and data-retention page, and confirm with your company that this is acceptable for this project. (You told me cloud processing is authorised; this is only to make the terms explicit.)
+**Provider data terms.** Review the provider terms and confirm with your company before sending real Nokia/IndoHR photos.
+
+- **Gemini unpaid/free tier:** Google states submitted content may be used to improve products and human reviewers may process API inputs and outputs. Google explicitly says not to submit sensitive, confidential, or personal information to unpaid services. The optional Gemini integration is for synthetic/non-confidential testing only.
+- **Gemini paid tier:** Google's terms distinguish paid services and state submitted content is not used to improve products. This still requires company approval and review of current terms.
+- **Anthropic API:** photos are processed under the applicable Anthropic commercial API terms; verify current retention and training terms before use.
 
 **The Word template contains example-site data** (site 31JKB_0197 and others) and real photos. `templates/*.docx` is in `.gitignore` so it is not pushed to a public repository by accident. The generator removes every example photo and value from the output (a test searches the whole package for the example strings).
 
 ## 2. Provider choice
 
-What I could check on 2026-10-20, and what I could not.
+What I checked on 2026-11-10; model availability, prices and terms can change.
 
-| Criterion | Claude Haiku 5.5 (`claude-haiku-5-5`) | Google Gemini Flash-Lite tier | OpenAI small models |
-|---|---|---|---|
-| Image input | Yes (official docs) | Yes | Yes |
-| Structured output | Forced tool call with JSON schema (used here); plus structured-output mode | JSON schema response mode | JSON schema mode |
-| Price (list) | $0.10 per M input, $0.50 per M output tokens for prompts under 100K tokens (from launch coverage; verify on Anthropic's pricing page) | Roughly similar low range, but third-party price pages disagree and the model line-up is changing (some models announced for deprecation). **Not verified.** | **Not researched.** |
-| Notes | Released 2026-10-07 (very new). Adaptive thinking is on by default and billed as output tokens, so this app disables it (`thinking: disabled`, `effort: low`). New tokenizer uses roughly 30% more tokens for the same text. | Fast moving model names make long-term maintenance harder. | n/a |
-| Quality on Indonesian telecom tower/equipment photos | **Not measured by me.** No vendor was tested on your photos. | Not measured | Not measured |
+| Criterion | Claude Haiku 5.5 (`claude-haiku-5-5`) | Google Gemini 3.6 Flash (`gemini-3.6-flash`) |
+|---|---|---|
+| Image input | Yes (official docs) | Yes (official docs) |
+| Structured output | Forced tool call with JSON schema | JSON schema response mode |
+| Cost/data terms | $0.10/M input and $0.50/M output tokens (prompts up to 100K); API usage is prepaid or invoiced under the account's billing setup | Free quota is available for eligible models; quota limits apply. Unpaid-tier content may be used to improve products and may be reviewed by people. |
+| Safety note | API is separate from Claude chat subscriptions | The free-tier path is for synthetic/non-confidential tests only; don't submit internal evidence |
+| Quality on Indonesian telecom tower/equipment photos | **Not measured.** | **Not measured.** |
 
-**Recommendation: Claude Haiku 5.5 as the primary provider**, because the API contract is documented and stable, it supports images and schema-bound output, and the price per image is very low at the sizes we send. **Conflict of interest, stated plainly:** I am Claude, made by Anthropic. Treat this recommendation as informed by documentation and pricing only, not by a benchmark. **Do a pilot** with 30 to 50 of your own photos before relying on it, and compare against a second provider if the results disappoint. Cost is not the deciding factor at this scale (see below); accuracy on your photos is.
+Anthropic remains the default provider for production. Gemini is an opt-in provider for Preview testing; set `VISION_PROVIDER=gemini` and `GEMINI_API_KEY` server-side. Do not use Google's unpaid tier with real QC evidence. Review Google's [model availability](https://ai.google.dev/gemini-api/docs/models), [pricing](https://ai.google.dev/gemini-api/docs/pricing), and [API terms](https://ai.google.dev/gemini-api/docs/terms) before setup; availability and terms can change. No model has been benchmarked on actual telecom site photos; all output remains a suggestion that a person must review.
 
 **Replaceable by design.** `server/vision/provider.ts` defines a small `VisionProvider` interface. To switch vendors, add a file next to `server/vision/anthropic.ts` that implements it, and select it in `handler.ts`. The rest of the app depends only on the validated `ImageAnalysis` shape in `shared/vision.ts`.
 
@@ -50,6 +54,8 @@ Estimate for one archive (list prices above, 1024 px images, default). Per image
 | 1,000 | about $0.25 to $0.58 |
 
 These are **estimates**. Token counts vary with the image, the provider's tokenizer and prompt length, and prices change. The app shows (a) a range before you send anything, and (b) the usage the provider actually reported after the run. Photos already analysed (same bytes, same settings) are cached in your browser and cost nothing next time.
+
+The estimate above applies only to Claude Haiku 5.5 at the checked list price. For Gemini, the free tier is quota-limited rather than priced per run in the UI; if the Google project is configured for paid usage, charges may apply. Check AI Studio quota and billing before sending images.
 
 Cost controls built in: you must press the button and confirm; image resolution (768/1024/1536 px); at most 1 to 5 parallel requests; retry with backoff on rate limits; a bad API key stops the whole run immediately instead of failing hundreds of times; failed images can be retried alone; **Stop** button.
 

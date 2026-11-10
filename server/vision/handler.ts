@@ -1,5 +1,6 @@
 import { AnalyzeRequestSchema, type AnalyzeResponse, type StatusResponse } from '../../shared/vision.js';
 import { createAnthropicProvider, DEFAULT_ANTHROPIC_MODEL } from './anthropic.js';
+import { createGeminiProvider, DEFAULT_GEMINI_MODEL } from './gemini.js';
 import type { Env, FetchLike, VisionProvider } from './provider.js';
 
 export const APP_VERSION = '0.3.1';
@@ -27,8 +28,25 @@ function safeEqual(a: string, b: string): boolean {
 }
 
 /** Why AI analysis cannot run right now, or undefined if it can. Never reveals secret values. */
-function unavailableReason(env: Env): string | undefined {
-  if (!env.ANTHROPIC_API_KEY) return 'No API key is configured on the server (ANTHROPIC_API_KEY). AI analysis is unavailable; you can still review images manually.';
+type ProviderConfig =
+  | { id: 'anthropic'; model: string; apiKey: string | undefined; keyName: 'ANTHROPIC_API_KEY' }
+  | { id: 'gemini'; model: string; apiKey: string | undefined; keyName: 'GEMINI_API_KEY' }
+  | { id: 'unknown'; model: 'unknown'; apiKey: undefined; keyName: '' };
+
+function providerConfig(env: Env): ProviderConfig {
+  const selected = (env.VISION_PROVIDER || 'anthropic').toLowerCase();
+  if (selected === 'gemini') {
+    return { id: 'gemini', model: env.GEMINI_MODEL || DEFAULT_GEMINI_MODEL, apiKey: env.GEMINI_API_KEY, keyName: 'GEMINI_API_KEY' };
+  }
+  if (selected === 'anthropic') {
+    return { id: 'anthropic', model: env.ANTHROPIC_MODEL || DEFAULT_ANTHROPIC_MODEL, apiKey: env.ANTHROPIC_API_KEY, keyName: 'ANTHROPIC_API_KEY' };
+  }
+  return { id: 'unknown', model: 'unknown', apiKey: undefined, keyName: '' };
+}
+
+function unavailableReason(env: Env, config: ProviderConfig): string | undefined {
+  if (config.id === 'unknown') return 'VISION_PROVIDER must be either anthropic or gemini. AI analysis is unavailable; you can still review images manually.';
+  if (!config.apiKey) return `No API key is configured on the server (${config.keyName}). AI analysis is unavailable; you can still review images manually.`;
   if (isProduction(env) && !env.QC_ACCESS_TOKEN) {
     return 'QC_ACCESS_TOKEN is not set. For safety, a deployed server refuses to forward images to the AI provider without an access token.';
   }
@@ -36,11 +54,12 @@ function unavailableReason(env: Env): string | undefined {
 }
 
 export function handleStatus(env: Env): Response {
-  const reason = unavailableReason(env);
+  const config = providerConfig(env);
+  const reason = unavailableReason(env, config);
   const body: StatusResponse = {
     configured: !reason,
-    provider: 'anthropic',
-    model: env.ANTHROPIC_MODEL || DEFAULT_ANTHROPIC_MODEL,
+    provider: config.id,
+    model: config.model,
     tokenRequired: !!env.QC_ACCESS_TOKEN,
     unavailableReason: reason,
     version: APP_VERSION,
@@ -61,7 +80,8 @@ function fail(code: Extract<AnalyzeResponse, { ok: false }>['error']['code'], me
 export async function handleAnalyze(request: Request, env: Env, deps: HandlerDeps = {}): Promise<Response> {
   if (request.method !== 'POST') return fail('bad_request', 'Use POST.', 405);
 
-  const reason = unavailableReason(env);
+  const config = providerConfig(env);
+  const reason = unavailableReason(env, config);
   if (reason && !deps.provider) return fail('not_configured', reason, 503);
 
   if (env.QC_ACCESS_TOKEN) {
@@ -91,8 +111,11 @@ export async function handleAnalyze(request: Request, env: Env, deps: HandlerDep
   if (!parsed.success) return fail('bad_request', 'Request did not match the expected format.', 400);
   if (parsed.data.dataBase64.length > MAX_BASE64_CHARS) return fail('payload_too_large', 'Image is too large. Lower the analysis resolution.', 413);
 
-  const provider =
-    deps.provider ?? createAnthropicProvider({ apiKey: env.ANTHROPIC_API_KEY!, model: env.ANTHROPIC_MODEL, fetchImpl: deps.fetchImpl });
+  const provider = deps.provider ?? (
+    config.id === 'gemini'
+      ? createGeminiProvider({ apiKey: config.apiKey!, model: config.model, fetchImpl: deps.fetchImpl })
+      : createAnthropicProvider({ apiKey: config.apiKey!, model: config.model, fetchImpl: deps.fetchImpl })
+  );
 
   // NOTE: never log the image, the key, or the token. Only the outcome code is useful for debugging.
   const result = await provider.analyze(parsed.data);

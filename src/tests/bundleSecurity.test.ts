@@ -20,7 +20,12 @@ beforeAll(() => {
   // Build with secret-looking values present in the environment, INCLUDING a mistaken VITE_-prefixed-free setup.
   execFileSync(process.execPath, [join(root, 'node_modules/vite/bin/vite.js'), 'build', '--outDir', out, '--emptyOutDir'], {
     cwd: root,
-    env: { ...process.env, ANTHROPIC_API_KEY: 'sk-ant-CANARY-SECRET-9f8e7d', QC_ACCESS_TOKEN: 'CANARY-TOKEN-abc123' },
+    env: {
+      ...process.env,
+      ANTHROPIC_API_KEY: 'sk-ant-CANARY-SECRET-9f8e7d',
+      GEMINI_API_KEY: 'AIza-CANARY-GEMINI-SECRET-123456',
+      QC_ACCESS_TOKEN: 'CANARY-TOKEN-abc123',
+    },
     stdio: 'pipe',
   });
   files = walk(out).filter((f) => /\.(js|html|css|map)$/.test(f)).map((f) => ({ name: f, text: readFileSync(f, 'utf8') }));
@@ -32,7 +37,7 @@ describe('production frontend bundle', () => {
   });
   it('does not contain API keys, access tokens, or even the names of the secret variables', () => {
     for (const f of files) {
-      for (const needle of ['sk-ant-CANARY', 'CANARY-TOKEN', 'ANTHROPIC_API_KEY', 'QC_ACCESS_TOKEN']) {
+      for (const needle of ['sk-ant-CANARY', 'AIza-CANARY', 'CANARY-TOKEN', 'ANTHROPIC_API_KEY', 'GEMINI_API_KEY', 'QC_ACCESS_TOKEN']) {
         expect(f.text.includes(needle), `${needle} found in ${f.name}`).toBe(false);
       }
     }
@@ -40,7 +45,9 @@ describe('production frontend bundle', () => {
   it('does not call the AI provider directly from the browser', () => {
     for (const f of files) {
       expect(f.text.includes('api.anthropic.com'), f.name).toBe(false);
+      expect(f.text.includes('generativelanguage.googleapis.com'), f.name).toBe(false);
       expect(f.text.includes('x-api-key'), f.name).toBe(false);
+      expect(f.text.includes('x-goog-api-key'), f.name).toBe(false);
     }
   });
   it('talks to its own backend only (/api/analyze, /api/status)', () => {
